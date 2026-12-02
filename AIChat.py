@@ -2,7 +2,7 @@ import streamlit as st
 from groq import Groq
 
 # 1. 페이지 기본 설정
-st.set_page_config(page_title="Groq AI 디자인 챗봇", page_icon="💬", layout="centered")
+st.set_page_config(page_title="만동헌바보", page_icon="💬", layout="centered")
 
 st.title("💬 Groq AI 크리에이티브 챗봇")
 st.caption("🚀 Powered by Groq LPU System | 홍익대학교 디자인 & 파이썬 코딩 멘토")
