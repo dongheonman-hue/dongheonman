@@ -5,7 +5,7 @@ from groq import Groq
 st.set_page_config(page_title="메뉴 추천", page_icon="🍔", layout="centered")
 
 st.title("🍔 메뉴 추천 챗봇")
-st.caption("🚀 Powered by Groq LPU System | 홍익대학교 디자인 & 파이썬 코딩 멘토")
+st.caption("🚀 Powered by Groq LPU System | 메뉴 추천 AI ")
 
 # 2. 사이드바 설정 (API Key 및 모델/페르소나 변경)
 with st.sidebar:
