@@ -2,9 +2,9 @@ import streamlit as st
 from groq import Groq
 
 # 1. 페이지 기본 설정
-st.set_page_config(page_title="만동헌바보", page_icon="💬", layout="centered")
+st.set_page_config(page_title="메뉴 추천", page_icon="🍔", layout="centered")
 
-st.title("💬 Groq AI 크리에이티브 챗봇")
+st.title("🍔 메뉴 추천 챗봇")
 st.caption("🚀 Powered by Groq LPU System | 홍익대학교 디자인 & 파이썬 코딩 멘토")
 
 # 2. 사이드바 설정 (API Key 및 모델/페르소나 변경)
@@ -24,9 +24,9 @@ with st.sidebar:
     system_prompt = st.text_area(
         "AI의 역할을 정의해 보세요:",
         value=(
-            "너는 홍익대학교 디자인 전공 학생들을 돕는 친절하고 창의적인 'AI 디자인 & 파이썬 멘토'야. "
-            "시각 디자인, 컬러 팔레트, 타이포그래피, UI/UX 아이디어뿐만 아니라 "
-            "디자인을 구현하기 위한 파이썬 코드도 알기 쉽게 설명해 줘."
+            "너는 사용자가 오늘 무슨 메뉴를 먹을지 알려주는 챗봇이야. "
+            "사용자가 사용할 수 있는 금액을 묻고 그 금액에 맞춘 메뉴를 추천해줘 "
+           
         ),
         height=150
     )
@@ -51,7 +51,7 @@ for msg in st.session_state.messages:
         st.markdown(msg["content"])
 
 # 5. 사용자 채팅 입력 및 AI 응답 처리
-if prompt := st.chat_input("메시지를 입력하세요... (예: 바우하우스 스타일의 컬러 팔레트 추천해 줘)"):
+if prompt := st.chat_input("메시지를 입력하세요... (예: 15000원대의 저녁 메뉴 추천해줘.)"):
     
     # API 키 확인
     if not groq_api_key:
