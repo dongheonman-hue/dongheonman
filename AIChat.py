@@ -41,7 +41,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = [
         {
             "role": "assistant",
-            "content": "안녕하세요! 디자인 아이디어 브레인스토밍부터 파이썬 코드 작성까지 무엇이든 물어보세요. 어떤 작업을 도와드릴까요? 🎨"
+            "content": "안녕하세요! 오늘도 뭐 먹을지 못 정하셨나요? 사용가능한 금액과 식사 시간대를 알려주시면 메뉴를 추천해 드릴게요! 🎨"
         }
     ]
 
